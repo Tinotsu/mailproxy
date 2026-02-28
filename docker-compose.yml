@@ -1,0 +1,14 @@
+services:
+  mailproxy:
+    build: .
+    container_name: mailproxy
+    ports:
+      - "25:25"
+    volumes:
+      - ./config.yml:/app/config.yml
+      - mailproxy-storage:/data/storage
+      - ./certs:/app/certs:ro
+    restart: unless-stopped
+
+volumes:
+  mailproxy-storage:

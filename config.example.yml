@@ -1,0 +1,21 @@
+# --- Required ---
+domain: proxy.yourdomain.com
+
+# --- Optional (sensible defaults) ---
+hmac_secret: ""
+hmac_length: 6
+address_prefix: ai
+storage_path: /data/storage
+smtp_port: 25
+smtp_host: 0.0.0.0
+
+# --- TLS (recommended) ---
+tls_cert: ""
+tls_key: ""
+
+# --- Retention (optional) ---
+auto_prune_days: 0
+
+# --- Basic abuse controls ---
+rate_limit_rejects: 10
+rate_limit_window: 300

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailproxy"
+version = "0.1.0"
+description = "Receive-only SMTP proxy for human-curated email input"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "aiosmtpd>=1.4.6",
+  "click>=8.0",
+  "PyYAML>=6.0",
+]
+
+[project.scripts]
+mailproxy = "mailproxy.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mailproxy*"]
